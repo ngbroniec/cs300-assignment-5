@@ -1,1 +1,15 @@
-/* Write your own responsive styles and focus treatment here. */
+:root { font-family: system-ui, sans-serif; line-height: 1.5; }
+body { margin: 0; }
+header nav { display: flex; gap: 1rem; padding: 0.75rem 1rem; background: #1f2937; }
+header a { color: #fff; padding: 0.25rem 0.5rem; }
+header a.active { text-decoration: underline; font-weight: 700; border-bottom: 3px solid #fbbf24; }
+main { max-width: 48rem; margin: 0 auto; padding: 1rem; }
+h1:focus { outline: 3px solid #2563eb; outline-offset: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+.book-list { padding-left: 1.2rem; }
+.book-list li { margin-bottom: 0.5rem; }
+[role="alert"] { border: 2px solid #b91c1c; padding: 0.75rem; }
+input[type="search"] { width: 100%; max-width: 20rem; padding: 0.4rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 0; background: #fff; padding: 0.5rem; }
+@media (max-width: 500px) { main { padding: 0.75rem; } }
